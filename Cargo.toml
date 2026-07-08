@@ -1,0 +1,10 @@
+[package]
+name = "NetworkSniffer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+crossterm = "0.29.0"
+etherparse = "0.20.3"
+pcap = "2.4.0"
+ratatui = "0.30.2"
